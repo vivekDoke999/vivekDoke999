@@ -1,10 +1,10 @@
 
 <div align="center">
 
-```bash
-vivek@iiit-vadodara:~$ whoami
-Backend Engineer • Applied AI • Building TeamUp
-```
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&height=55&lines=Backend+Engineering+%7C+Applied+AI;Building+TeamUp+with+FastAPI+%26+PostgreSQL;Turning+ideas+into+working+software" alt="Typing introduction" />
+</div>
+
 
 </div>
 
