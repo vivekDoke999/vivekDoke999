@@ -40,6 +40,7 @@ Currently building **[TeamUp](https://github.com/vivekDoke999/TeamUp)**, a multi
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 **AI & Machine Learning**
 
@@ -58,19 +59,25 @@ Currently building **[TeamUp](https://github.com/vivekDoke999/TeamUp)**, a multi
 
 ---
 
+
 ### Featured Project
 
 <div align="center">
 
 <a href="https://github.com/vivekDoke999/TeamUp">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=vivekDoke999&repo=TeamUp&theme=tokyonight&hide_border=true" alt="TeamUp project"/>
+<strong>TeamUp — Multi-Tenant Collaborative Workspace Platform</strong>
 </a>
 
-**TeamUp — Multi-Tenant Project Management SaaS**
-
+<p>
 FastAPI · PostgreSQL · SQLAlchemy · JWT · RBAC · Docker
+</p>
+
+<a href="https://github.com/vivekDoke999/TeamUp">
+View Repository →
+</a>
 
 </div>
+
 
 ---
 
@@ -78,13 +85,7 @@ FastAPI · PostgreSQL · SQLAlchemy · JWT · RBAC · Docker
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vivekDoke999&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-
 <img height="165" src="https://streak-stats.demolab.com?user=vivekDoke999&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-<br/>
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekDoke999&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
 </div>
 
@@ -94,7 +95,7 @@ FastAPI · PostgreSQL · SQLAlchemy · JWT · RBAC · Docker
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vivekDoke999/vivekDoke999/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/vivekDoke999/vivekDoke999/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
 
 </div>
 
