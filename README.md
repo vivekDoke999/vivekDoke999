@@ -16,12 +16,12 @@
 
 B.Tech Computer Science student at **IIIT Vadodara (Class of 2029)**, focused on backend engineering, database systems and applied AI.
 
-Currently building **[TeamUp](https://github.com/vivekDoke999/TeamUp)**, a multi-tenant project management SaaS using FastAPI, PostgreSQL and SQLAlchemy.
+Developed [**TeamUp**](https://github.com/vivekDoke999/TeamUp), a multi-tenant collaborative workspace platform using FastAPI, PostgreSQL and SQLAlchemy.
 
 - Interested in backend architecture, API design and distributed systems.
 - Exploring LLMs, RAG pipelines and AI-powered developer tools.
 - Open-source contributor at **GSSoC '26**.
-- **3★ CodeChef**.
+- **3⭐ CodeChef**.
 
 ---
 
@@ -59,7 +59,6 @@ Currently building **[TeamUp](https://github.com/vivekDoke999/TeamUp)**, a multi
 
 ---
 
-
 ### Featured Project
 
 <div align="center">
@@ -68,16 +67,11 @@ Currently building **[TeamUp](https://github.com/vivekDoke999/TeamUp)**, a multi
 <strong>TeamUp — Multi-Tenant Collaborative Workspace Platform</strong>
 </a>
 
-<p>
-FastAPI · PostgreSQL · SQLAlchemy · JWT · RBAC · Docker
-</p>
+<p>FastAPI · PostgreSQL · SQLAlchemy · JWT · RBAC · Docker</p>
 
-<a href="https://github.com/vivekDoke999/TeamUp">
-View Repository →
-</a>
+<a href="https://github.com/vivekDoke999/TeamUp">View Repository →</a>
 
 </div>
-
 
 ---
 
