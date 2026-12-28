@@ -1,37 +1,60 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Vivek+Doke;Backend+Engineering+%7C+Applied+AI;Building+Reliable+Software+Systems" alt="Introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=750&height=55&lines=Vivek+Doke;Backend+Engineering+%7C+Applied+AI;Building+Systems%2C+Not+Just+Projects;Exploring+LLMs+%26+RAG" alt="Typing introduction"/>
 
-**B.Tech Computer Science | IIIT Vadodara | Class of 2029**
+**Backend Engineering | Applied AI | Open Source**
 
-[LinkedIn](https://www.linkedin.com/in/vivek-doke/) · [GitHub](https://github.com/vivekDoke999) · [Email](mailto:vivek.doke2007@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vivekDoke999)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivek-doke/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vivek.doke2007@gmail.com)
 
 </div>
 
 ---
 
-### About
+### About Me
 
-Computer Science undergraduate focused on **backend engineering, database systems, and applied AI**.
+B.Tech Computer Science student at **IIIT Vadodara (Class of 2029)**, focused on backend engineering, database systems and applied AI.
 
-Interested in building reliable APIs, designing scalable backend architectures, and integrating LLM-powered capabilities into practical software applications.
+Currently building **[TeamUp](https://github.com/vivekDoke999/TeamUp)**, a multi-tenant project management SaaS using FastAPI, PostgreSQL and SQLAlchemy.
 
-Currently developing **[TeamUp](https://github.com/vivekDoke999/TeamUp)**, a multi-tenant project management platform built with FastAPI and PostgreSQL.
-
-**Current interests:** Backend Architecture · Distributed Systems · PostgreSQL · LLM Applications · RAG
+- Interested in backend architecture, API design and distributed systems.
+- Exploring LLMs, RAG pipelines and AI-powered developer tools.
+- Open-source contributor at **GSSoC '26**.
+- **3★ CodeChef**.
 
 ---
 
 ### Technical Skills
 
-| Domain | Technologies |
-|---|---|
-| Languages | Python, C++, Java, SQL |
-| Backend | FastAPI, REST APIs, SQLAlchemy, JWT, Pydantic |
-| Databases | PostgreSQL, Redis |
-| AI Engineering | LangChain, RAG, LLMs, ChromaDB |
-| DevOps & Tools | Docker, Git, GitHub, Linux, Postman |
-| Core CS | Data Structures & Algorithms, OOP, DBMS, Operating Systems |
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Backend & Databases**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**AI & Machine Learning**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-7057FF?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge)
+
+**DevOps & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
@@ -40,25 +63,18 @@ Currently developing **[TeamUp](https://github.com/vivekDoke999/TeamUp)**, a mul
 <div align="center">
 
 <a href="https://github.com/vivekDoke999/TeamUp">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=vivekDoke999&repo=TeamUp&theme=tokyonight&hide_border=true" alt="TeamUp"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=vivekDoke999&repo=TeamUp&theme=tokyonight&hide_border=true" alt="TeamUp project"/>
 </a>
 
-**TeamUp — Multi-Tenant Project Management Platform**
+**TeamUp — Multi-Tenant Project Management SaaS**
+
+FastAPI · PostgreSQL · SQLAlchemy · JWT · RBAC · Docker
 
 </div>
 
-- Workspace-based multi-tenancy and resource isolation.
-- JWT authentication and role-based access control.
-- RESTful APIs using FastAPI.
-- PostgreSQL integration with SQLAlchemy.
-- Database migrations using Alembic.
-- Docker-based development and deployment.
-
-**Repository:** [github.com/vivekDoke999/TeamUp](https://github.com/vivekDoke999/TeamUp)
-
 ---
 
-### GitHub Statistics
+### GitHub Analytics
 
 <div align="center">
 
@@ -68,7 +84,7 @@ Currently developing **[TeamUp](https://github.com/vivekDoke999/TeamUp)**, a mul
 
 <br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekDoke999&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekDoke999&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
 </div>
 
@@ -78,7 +94,7 @@ Currently developing **[TeamUp](https://github.com/vivekDoke999/TeamUp)**, a mul
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vivekDoke999/vivekDoke999/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution activity"/>
+<img src="https://raw.githubusercontent.com/vivekDoke999/vivekDoke999/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation"/>
 
 </div>
 
@@ -88,6 +104,6 @@ Currently developing **[TeamUp](https://github.com/vivekDoke999/TeamUp)**, a mul
 
 **Building. Learning. Improving.**
 
-<sub>Open to learning opportunities and meaningful open-source contributions.</sub>
+<sub>Turning ideas into reliable software.</sub>
 
 </div>
